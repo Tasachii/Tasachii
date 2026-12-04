@@ -32,9 +32,21 @@ Interested in Data Engineering · Web Development · Backend · AI
 <img src="https://skillicons.dev/icons?i=supabase,docker,git,githubactions,vitest&theme=dark" alt="data services, development and testing tools" />
 
 <br/>
-<sub>Data: SQL · Apache Spark (PySpark) · Databricks · Delta Lake · dbt · Airflow · pandas · PostGIS · DuckDB</sub>
+<img src="https://img.shields.io/badge/SQL-1b2a4a?style=flat-square" alt="SQL" />
+<img src="https://img.shields.io/badge/Apache%20Spark%20%28PySpark%29-1b2a4a?style=flat-square&logo=apachespark&logoColor=white" alt="Apache Spark (PySpark)" />
+<img src="https://img.shields.io/badge/Databricks-1b2a4a?style=flat-square&logo=databricks&logoColor=white" alt="Databricks" />
+<img src="https://img.shields.io/badge/Delta%20Lake-1b2a4a?style=flat-square" alt="Delta Lake" />
+<img src="https://img.shields.io/badge/dbt-1b2a4a?style=flat-square" alt="dbt" />
 <br/>
-<sub>Backend and testing: REST APIs · Socket.IO · Playwright · node:test</sub>
+<img src="https://img.shields.io/badge/Airflow-1b2a4a?style=flat-square&logo=apacheairflow&logoColor=white" alt="Airflow" />
+<img src="https://img.shields.io/badge/pandas-1b2a4a?style=flat-square&logo=pandas&logoColor=white" alt="pandas" />
+<img src="https://img.shields.io/badge/PostGIS-1b2a4a?style=flat-square" alt="PostGIS" />
+<img src="https://img.shields.io/badge/DuckDB-1b2a4a?style=flat-square&logo=duckdb&logoColor=white" alt="DuckDB" />
+<br/>
+<img src="https://img.shields.io/badge/REST%20APIs-1b2a4a?style=flat-square" alt="REST APIs" />
+<img src="https://img.shields.io/badge/Socket.IO-1b2a4a?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.IO" />
+<img src="https://img.shields.io/badge/Playwright-1b2a4a?style=flat-square" alt="Playwright" />
+<img src="https://img.shields.io/badge/node%3Atest-1b2a4a?style=flat-square&logo=nodedotjs&logoColor=white" alt="node:test" />
 
 </div>
 
