@@ -53,7 +53,7 @@ A billing app I built for independent tutors. It lets tutors log lessons, calcul
 
 <sub>`React` · `TypeScript` · `Vite` · `Supabase` · `PostgreSQL` · `LINE Messaging API` · `Playwright`</sub>
 
-[Repository](https://github.com/Tasachii/Solo-Tutor)
+[**▶ Demo**](https://tasachii.github.io/Solo-Tutor/) &nbsp;·&nbsp; [Repository](https://github.com/Tasachii/Solo-Tutor)
 
 </td>
 </tr>
