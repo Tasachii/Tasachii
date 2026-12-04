@@ -2,15 +2,15 @@
 
 <div align="center">
 
-<img width="100%" src="./assets/header.svg" alt="Tasachii — Software Engineer · Backend · Full-Stack" />
+<img width="100%" src="./assets/header.svg" alt="Phasathat — Software Engineering, Backend and Data Engineering" />
 
 <br/><br/>
 
-Software & Knowledge Engineering student &#64;Kasetsart University
+Software and Knowledge Engineering student at Kasetsart University
 
 <br/>
 
-Interested in Data Engineering · Web Development · Backend · AI
+I enjoy building web applications and working with data. I’m especially interested in backend and data platform engineering.
 
 <br/>
 
@@ -25,12 +25,16 @@ Interested in Data Engineering · Web Development · Backend · AI
 <div align="center">
 <br/>
 
-<img src="https://skillicons.dev/icons?i=ts,js,python,cpp,nodejs,nestjs,fastapi,docker,nginx&theme=dark" alt="languages and backend" />
+<img src="https://skillicons.dev/icons?i=go,ts,js,python,nodejs,nestjs,fastapi,django&theme=dark" alt="languages and backend" />
 <br/>
-<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,postgres,sqlite,mongodb,git,githubactions,vitest&theme=dark" alt="frontend, databases and tools" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,html,css,postgres,sqlite,mongodb,prisma&theme=dark" alt="frontend and databases" />
+<br/>
+<img src="https://skillicons.dev/icons?i=supabase,docker,git,githubactions,vitest&theme=dark" alt="data services, development and testing tools" />
 
 <br/>
-<sub>Also: Fastify · WebSocket · Claude API · PWA · Playwright · PySpark / Databricks</sub>
+<sub>Data: SQL · Apache Spark (PySpark) · Databricks · Delta Lake · dbt · Airflow · pandas · PostGIS · DuckDB</sub>
+<br/>
+<sub>Backend and testing: REST APIs · Socket.IO · Playwright · node:test</sub>
 
 </div>
 
@@ -45,33 +49,11 @@ Interested in Data Engineering · Web Development · Backend · AI
 <td colspan="2" valign="top">
 
 #### Solo Tutor
-แอปช่วยงานหลังบ้านให้ครูสอนพิเศษที่ทำงานคนเดียว แตะครั้งเดียวเมื่อสอนเสร็จ สิ้นเดือนแอปคิดเงินและร่างบิลกับข้อความในน้ำเสียงของครูให้ ครูอ่านแล้วกด **ส่งใน LINE** ผู้ปกครองไม่ต้องโหลดแอป ได้ข้อความ บิลพร้อม QR พร้อมเพย์ที่ใส่ยอดไว้แล้ว และใบเสร็จ มีปฏิทินรายสัปดาห์ที่ล็อกคิวซ้อนให้ ตัวนับว่าสอนไปแล้วกี่ครั้งของคอร์ส และ LINE Official Account จริงอยู่เบื้องหลัง — ส่งถึงมือถือจริงจากระบบจริงแล้ว ข้อมูลอยู่ในเครื่องครู สำเนาบนคลาวด์เข้ารหัสก่อนออกจากเบราว์เซอร์ **ทดสอบอัตโนมัติ 865 + 177 + 48 ข้อ**
+A billing app I built for independent tutors. It lets tutors log lessons, calculate monthly fees, and send PromptPay bills and receipts to parents through LINE. Our team placed third at KU Startup, and the app received positive feedback from tutors who tried it. The project is no longer active.
 
 <sub>`React` · `TypeScript` · `Vite` · `Supabase` · `PostgreSQL` · `LINE Messaging API` · `Playwright`</sub>
 
-[**▶ ลองเล่น**](https://tasachii.github.io/Solo-Tutor/) &nbsp;·&nbsp; [โค้ด](https://github.com/Tasachii/Solo-Tutor)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### Pocketo
-On-device finance PWA. Log an expense in 3 taps — 100% on your device, no account. Money is stored as integer satang (no float bugs), with a Thai income-tax estimator. **165 unit tests** in CI.
-
-<sub>`React` · `TypeScript` · `Vite` · `Dexie` · `Vitest`</sub>
-
-[**▶ live demo**](https://tasachii.github.io/Pocketo/) &nbsp;·&nbsp; [repo](https://github.com/Tasachii/Pocketo)
-
-</td>
-<td width="50%" valign="top">
-
-#### TodoDesu
-Local-first todo with a terminal CLI and web client sharing one Fastify + SQLite API, plus a standalone browser/iOS engine for server-free use. **238 unit tests + 7 e2e scenarios**.
-
-<sub>`Node.js` · `Fastify` · `SQLite` · `React` · `Capacitor`</sub>
-
-[**▶ live demo**](https://tasachii.github.io/TodoDesu/) &nbsp;·&nbsp; [repo](https://github.com/Tasachii/TodoDesu)
+[Repository](https://github.com/Tasachii/Solo-Tutor)
 
 </td>
 </tr>
@@ -79,43 +61,99 @@ Local-first todo with a terminal CLI and web client sharing one Fastify + SQLite
 <td width="50%" valign="top">
 
 #### LINE Task Manager
-Turns LINE group messages into a realtime Kanban board. Task extraction via Claude API (fail-open), order kept safe with Postgres advisory locks. One `docker compose` up.
+A task board that turns messages from LINE group chats into cards. I built it so duplicate messages don’t create duplicate tasks, and failed notifications can be retried without losing board updates.
 
-<sub>`TypeScript` · `NestJS` · `PostgreSQL` · `WebSocket` · `Docker`</sub>
+<sub>`TypeScript` · `NestJS` · `React` · `PostgreSQL` · `Socket.IO` · `Docker`</sub>
 
-[**▶ live demo**](https://tasachii.github.io/Line-Task-Manager/) &nbsp;·&nbsp; [repo](https://github.com/Tasachii/Line-Task-Manager)
+[**▶ Demo**](https://tasachii.github.io/Line-Task-Manager/) &nbsp;·&nbsp; [Repository](https://github.com/Tasachii/Line-Task-Manager)
 
 </td>
 <td width="50%" valign="top">
 
 #### Sendo
-Multi-tenant Thai logistics invoicing built on *poka-yoke* — VAT and withholding tax are computed and read-only, and an invoice can't be issued until it's valid under มาตรา 86/4. Money is integer satang; issues tax-invoice + 50 ทวิ PDFs. **222 tests**.
+An invoicing app for logistics companies in Thailand. It helps users turn quotes into invoices and receipts, keeps each company’s records separate, and handles currency calculations in integer satang to avoid rounding errors.
 
-<sub>`Next.js` · `TypeScript` · `Prisma` · `SQLite` · `NextAuth` · `@react-pdf`</sub>
+<sub>`Next.js` · `TypeScript` · `Prisma` · `SQLite` · `NextAuth`</sub>
 
-[**▶ live demo**](https://tasachii.github.io/Sendo/) &nbsp;·&nbsp; [repo](https://github.com/Tasachii/Sendo)
+[**▶ Demo**](https://tasachii.github.io/Sendo/) &nbsp;·&nbsp; [Repository](https://github.com/Tasachii/Sendo)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-#### Siam Commerce
-End-to-end local data platform for a simulated Thai e-commerce/logistics company: daily orders, payment reconciliation, and marketing attribution. Dirty and late source data is injected deliberately, recorded in manifests, and caught by **76 pytest + 53 dbt tests**.
+#### Chess Data Lakehouse
+A data lakehouse for one million Lichess games. I built an incremental Bronze, Silver, and Gold pipeline and checked that the Databricks results matched the local PySpark output.
 
-<sub>`Python` · `DuckDB` · `dbt` · `Airflow` · `Docker` · `pytest`</sub>
+<sub>`Python` · `PySpark` · `Databricks` · `Delta Lake` · `SQL`</sub>
 
-[repo](https://github.com/Tasachii/Siam-Commerce)
+[Repository](https://github.com/Tasachii/Chess-Data-Lakehouse)
 
 </td>
 <td width="50%" valign="top">
 
+#### Siam Commerce
+A data warehouse for a simulated Thai e-commerce business. It combines sales, payments, and marketing data, with checks for duplicate orders, late refunds, and inconsistent records.
+
+<sub>`Python` · `DuckDB` · `dbt` · `Airflow` · `Docker` · `pytest`</sub>
+
+[Repository](https://github.com/Tasachii/Siam-Commerce)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### Bangkok Urban Intelligence
+A data pipeline and interactive map exploring access to public transit across Bangkok’s 50 districts. It uses OpenStreetMap data to measure straight-line distances from mapped places to transit.
+
+<sub>`Python` · `PostGIS` · `dbt` · `JavaScript` · `SVG`</sub>
+
+[Repository](https://github.com/Tasachii/Bangkok-Urban-Intelligence)
+
+</td>
+<td width="50%" valign="top">
+
+#### GuildBoard
+A course dashboard built by a team of four. I worked on the FastAPI event-publishing feature, tested role permissions, and set up automated tests in GitHub Actions.
+
+<sub>`FastAPI` · `PostgreSQL` · `React` · `Docker` · `GitHub Actions`</sub>
+
+[Repository](https://github.com/PichaWi/GuildBoard)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### Pocketo
+A personal finance app for recording expenses and estimating Thai income tax. It works without an account and stores data locally on the user’s device.
+
+<sub>`React` · `TypeScript` · `Vite` · `Dexie` · `Vitest`</sub>
+
+[**▶ Demo**](https://tasachii.github.io/Pocketo/) &nbsp;·&nbsp; [Repository](https://github.com/Tasachii/Pocketo)
+
+</td>
+<td width="50%" valign="top">
+
+#### TodoDesu
+A local-first task manager with a terminal CLI and a web app that share a Fastify and SQLite backend. It also has a standalone version that works without a server.
+
+<sub>`Node.js` · `Fastify` · `SQLite` · `React` · `Capacitor`</sub>
+
+[**▶ Demo**](https://tasachii.github.io/TodoDesu/) &nbsp;·&nbsp; [Repository](https://github.com/Tasachii/TodoDesu)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
 #### Tasachii-Tools
-Personal Claude Code plugin marketplace with nine on-demand plugins for README work, QA, slide decks, thinking, data engineering, ML, full-stack design, and university workflows. Runs locally with no server or telemetry; stdlib-Python guards validate manifests, references, links, triggers, and versions.
+A collection of Claude Code plugins I made to help with everyday tasks such as writing documentation, reviewing projects, and working on data engineering and software development.
 
 <sub>`Claude Code` · `Markdown` · `Python` · `Playwright` · `GitHub Actions`</sub>
 
-[repo](https://github.com/Tasachii/Tasachii-Tools)
+[Repository](https://github.com/Tasachii/Tasachii-Tools)
 
 </td>
 </tr>
