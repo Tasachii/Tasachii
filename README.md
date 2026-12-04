@@ -6,11 +6,11 @@
 
 <br/><br/>
 
-Software and Knowledge Engineering student at Kasetsart University
+Software & Knowledge Engineering student &#64;Kasetsart University
 
 <br/>
 
-I enjoy building web applications and working with data. I’m especially interested in backend and data platform engineering.
+Interested in Data Engineering · Web Development · Backend · AI
 
 <br/>
 
