@@ -196,9 +196,9 @@ A collection of Claude Code plugins I made to help with everyday tasks such as w
 &nbsp;
 <a href="https://www.linkedin.com/in/phasathat/"><img src="https://img.shields.io/badge/LinkedIn-4a6fa5?style=flat-square&logo=linkedin&logoColor=white" alt="linkedin" /></a>
 &nbsp;
-<a href="https://www.instagram.com/ttpxt_"><img src="https://img.shields.io/badge/Instagram-2c5364?style=flat-square&logo=instagram&logoColor=white" alt="instagram" /></a>
+<a href="https://www.instagram.com/ttpxt_/"><img src="https://img.shields.io/badge/Instagram-2c5364?style=flat-square&logo=instagram&logoColor=white" alt="instagram" /></a>
 &nbsp;
-<a href="https://web.facebook.com/TAE.DS.48/"><img src="https://img.shields.io/badge/Facebook-1b2a4a?style=flat-square&logo=facebook&logoColor=white" alt="facebook" /></a>
+<a href="https://www.facebook.com/TAE.DS.48/"><img src="https://img.shields.io/badge/Facebook-1b2a4a?style=flat-square&logo=facebook&logoColor=white" alt="facebook" /></a>
 
 <br/><br/>
 
