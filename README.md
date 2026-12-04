@@ -87,7 +87,7 @@ A data lakehouse for one million Lichess games. I built an incremental Bronze, S
 
 <sub>`Python` · `PySpark` · `Databricks` · `Delta Lake` · `SQL`</sub>
 
-[Repository](https://github.com/Tasachii/Chess-Data-Lakehouse)
+[**▶ Demo**](https://tasachii.github.io/Chess-Data-Lakehouse/) &nbsp;·&nbsp; [Repository](https://github.com/Tasachii/Chess-Data-Lakehouse)
 
 </td>
 <td width="50%" valign="top">
@@ -97,7 +97,7 @@ A data warehouse for a simulated Thai e-commerce business. It combines sales, pa
 
 <sub>`Python` · `DuckDB` · `dbt` · `Airflow` · `Docker` · `pytest`</sub>
 
-[Repository](https://github.com/Tasachii/Siam-Commerce)
+[**▶ Demo**](https://data-platform-amber.vercel.app/) &nbsp;·&nbsp; [Repository](https://github.com/Tasachii/Siam-Commerce)
 
 </td>
 </tr>
@@ -109,7 +109,7 @@ A data pipeline and interactive map exploring access to public transit across Ba
 
 <sub>`Python` · `PostGIS` · `dbt` · `JavaScript` · `SVG`</sub>
 
-[Repository](https://github.com/Tasachii/Bangkok-Urban-Intelligence)
+[**▶ Demo**](https://tasachii.github.io/Bangkok-Urban-Intelligence/citywide/) &nbsp;·&nbsp; [Repository](https://github.com/Tasachii/Bangkok-Urban-Intelligence)
 
 </td>
 <td width="50%" valign="top">
@@ -119,7 +119,7 @@ A course dashboard built by a team of four. I worked on the FastAPI event-publis
 
 <sub>`FastAPI` · `PostgreSQL` · `React` · `Docker` · `GitHub Actions`</sub>
 
-[Repository](https://github.com/PichaWi/GuildBoard)
+[**▶ Video demo**](https://youtu.be/VPP77DBcm20) &nbsp;·&nbsp; [Repository](https://github.com/PichaWi/GuildBoard)
 
 </td>
 </tr>
@@ -153,7 +153,7 @@ A collection of Claude Code plugins I made to help with everyday tasks such as w
 
 <sub>`Claude Code` · `Markdown` · `Python` · `Playwright` · `GitHub Actions`</sub>
 
-[Repository](https://github.com/Tasachii/Tasachii-Tools)
+[**▶ Usage example**](https://github.com/Tasachii/Tasachii-Tools#craft-readme) &nbsp;·&nbsp; [Repository](https://github.com/Tasachii/Tasachii-Tools)
 
 </td>
 </tr>
